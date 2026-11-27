@@ -1,6 +1,6 @@
 ## Hi, I'm Ikhsan Nur Fadlie 👋
 
-I build LLM applications, analytics tools, and dashboards. I'm an Informatics Engineering graduate and a Data Analyst Intern at BSPJI Pekanbaru. My projects focus on validated SQL, explainable retrieval, and data quality.
+I'm a data analyst with a background in Informatics Engineering. I build dashboards and create data visualizations that help people track performance and understand trends. I also develop LLM-powered tools for data exploration and analysis.
 
 [Portfolio](https://ikhsannurfadlie.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ikhsannurfadlie/)
 
