@@ -1,23 +1,29 @@
-![Ikhsan Nur Fadlie · Applied AI & Data](assets/profile-banner.svg)
+## Hi, I'm Ikhsan Nur Fadlie 👋
 
-I build LLM applications, analytics tools, and dashboards. I'm an Informatics Engineering graduate and Data Analyst Intern at BSPJI Pekanbaru, with a focus on validated SQL, explainable retrieval, and data quality.
+I build LLM applications, analytics tools, and dashboards. I'm an Informatics Engineering graduate and a Data Analyst Intern at BSPJI Pekanbaru. My projects focus on validated SQL, explainable retrieval, and data quality.
 
 [Portfolio](https://ikhsannurfadlie.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/ikhsannurfadlie/)
 
-## Selected projects
+### Tech stack
 
-| Project | What I built |
-| --- | --- |
-| [**InsightSQL AI**](https://github.com/Ikhsanfadlie17/insightsql-ai) | A spreadsheet analyst that answers questions in Indonesian or English using validated SQL on DuckDB. [Architecture](https://github.com/Ikhsanfadlie17/insightsql-ai/blob/main/docs/ARCHITECTURE.md) · [Evaluation](https://github.com/Ikhsanfadlie17/insightsql-ai/blob/main/docs/EVALUATION.md) |
-| [**GraphRAG Gym**](https://github.com/Ikhsanfadlie17/graphrag-gym) | An exercise recommendation system that retrieves context from a Neo4j knowledge graph before generating an answer. [Case study](https://ikhsannurfadlie.vercel.app/proyek/graphrag-fitness/) |
-| [**Portfolio Website**](https://github.com/Ikhsanfadlie17/portofolio-web) | A Next.js portfolio with interactive demos and case studies in applied AI and business intelligence. [Visit the site](https://ikhsannurfadlie.vercel.app/) |
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4355A0?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-007D74?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-CE344D?style=flat-square&logo=streamlit&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-F6D74B?style=flat-square&logo=duckdb&logoColor=151515) ![SQLGlot](https://img.shields.io/badge/SQLGlot-486D93?style=flat-square)
 
-## Tools I work with
+![Neo4j](https://img.shields.io/badge/Neo4j-13679A?style=flat-square&logo=neo4j&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-176B65?style=flat-square&logo=langchain&logoColor=white) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-354957?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-202A37?style=flat-square&logo=nextdotjs&logoColor=white) ![Apps Script](https://img.shields.io/badge/Apps%20Script-2C6CCB?style=flat-square&logo=googleappsscript&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F8CF45?style=flat-square)
 
-Python · SQL · FastAPI · DuckDB · Streamlit · Neo4j · Power BI
+### Selected projects
+
+- **[InsightSQL AI](https://github.com/Ikhsanfadlie17/insightsql-ai)** — Analyze Excel or CSV with questions in Indonesian or English, validated SQL, and charts. [Architecture](https://github.com/Ikhsanfadlie17/insightsql-ai/blob/main/docs/ARCHITECTURE.md) · [Evaluation](https://github.com/Ikhsanfadlie17/insightsql-ai/blob/main/docs/EVALUATION.md)
+- **[GraphRAG Gym](https://github.com/Ikhsanfadlie17/graphrag-gym)** — Exercise recommendations grounded in a Neo4j knowledge graph. [Case study](https://ikhsannurfadlie.vercel.app/proyek/graphrag-fitness/)
+- **[Portfolio Website](https://github.com/Ikhsanfadlie17/portofolio-web)** — Interactive BI dashboards and applied AI case studies. [Visit the site](https://ikhsannurfadlie.vercel.app/)
 
 <details>
 <summary>See InsightSQL AI in action</summary>
 <br>
 <img src="https://raw.githubusercontent.com/Ikhsanfadlie17/insightsql-ai/eef9fd716a4bc09e16c912d6811c1412ddcb53d3/docs/screenshots/ai-analyst-sql.png" alt="InsightSQL AI answers a question in Indonesian and charts the results from synthetic data" width="680">
 </details>
+
+### GitHub activity
+
+[![GitHub contribution streak for Ikhsan Nur Fadlie](https://streak-stats.demolab.com/?user=Ikhsanfadlie17&theme=github-dark&hide_border=true&border_radius=8&timezone=Asia%2FJakarta&ring=78DDF5&fire=78DDF5&currStreakLabel=78DDF5)](https://github.com/Ikhsanfadlie17#js-contribution-activity)
+
+[View contribution activity](https://github.com/Ikhsanfadlie17#js-contribution-activity)
