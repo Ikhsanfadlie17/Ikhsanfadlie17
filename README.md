@@ -9,7 +9,7 @@ I build LLM applications, analytics tools, and dashboards. I'm an Informatics En
 | Project | What I built |
 | --- | --- |
 | [**InsightSQL AI**](https://github.com/Ikhsanfadlie17/insightsql-ai) | A spreadsheet analyst that answers questions in Indonesian or English using validated SQL on DuckDB. [Architecture](https://github.com/Ikhsanfadlie17/insightsql-ai/blob/main/docs/ARCHITECTURE.md) · [Evaluation](https://github.com/Ikhsanfadlie17/insightsql-ai/blob/main/docs/EVALUATION.md) |
-| [**Fitness Recommendation with GraphRAG**](https://github.com/Ikhsanfadlie17/Skripsi-Graph-RAG) | An exercise recommendation system that retrieves context from a Neo4j knowledge graph before generating an answer. [Case study](https://ikhsannurfadlie.vercel.app/proyek/graphrag-fitness/) |
+| [**GraphRAG Gym**](https://github.com/Ikhsanfadlie17/graphrag-gym) | An exercise recommendation system that retrieves context from a Neo4j knowledge graph before generating an answer. [Case study](https://ikhsannurfadlie.vercel.app/proyek/graphrag-fitness/) |
 | [**Portfolio Website**](https://github.com/Ikhsanfadlie17/portofolio-web) | A Next.js portfolio with interactive demos and case studies in applied AI and business intelligence. [Visit the site](https://ikhsannurfadlie.vercel.app/) |
 
 ## Tools I work with
