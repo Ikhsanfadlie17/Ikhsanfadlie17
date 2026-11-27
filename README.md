@@ -6,9 +6,9 @@ I build LLM applications, analytics tools, and dashboards. I'm an Informatics En
 
 ### Tech stack
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4355A0?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-007D74?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-CE344D?style=flat-square&logo=streamlit&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-F6D74B?style=flat-square&logo=duckdb&logoColor=151515) ![SQLGlot](https://img.shields.io/badge/SQLGlot-486D93?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4355A0?style=flat-square) ![FastAPI](https://img.shields.io/badge/FastAPI-007D74?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-CE344D?style=flat-square&logo=streamlit&logoColor=white)
 
-![Neo4j](https://img.shields.io/badge/Neo4j-13679A?style=flat-square&logo=neo4j&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-176B65?style=flat-square&logo=langchain&logoColor=white) ![OpenAI API](https://img.shields.io/badge/OpenAI%20API-354957?style=flat-square) ![Next.js](https://img.shields.io/badge/Next.js-202A37?style=flat-square&logo=nextdotjs&logoColor=white) ![Apps Script](https://img.shields.io/badge/Apps%20Script-2C6CCB?style=flat-square&logo=googleappsscript&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F8CF45?style=flat-square)
+![Neo4j](https://img.shields.io/badge/Neo4j-13679A?style=flat-square&logo=neo4j&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-176B65?style=flat-square&logo=langchain&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-202A37?style=flat-square&logo=nextdotjs&logoColor=white) ![Apps Script](https://img.shields.io/badge/Apps%20Script-2C6CCB?style=flat-square&logo=googleappsscript&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F8CF45?style=flat-square)
 
 ### Selected projects
 
