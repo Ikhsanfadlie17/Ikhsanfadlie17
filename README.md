@@ -10,7 +10,7 @@ I'm a data analyst with a background in Informatics Engineering. I build dashboa
 
 ![SQL](https://img.shields.io/badge/SQL-4355A0?style=flat-square) ![Streamlit](https://img.shields.io/badge/Streamlit-CE344D?style=flat-square&logo=streamlit&logoColor=white) ![Apps Script](https://img.shields.io/badge/Apps%20Script-2C6CCB?style=flat-square&logo=googleappsscript&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F8CF45?style=flat-square)
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-202A37?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-106B7F?style=flat-square&logo=tailwindcss&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-087EA4?style=flat-square&logo=react&logoColor=white) ![Next.js](https://img.shields.io/badge/Next.js-202A37?style=flat-square&logo=nextdotjs&logoColor=white) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-106B7F?style=flat-square&logo=tailwindcss&logoColor=white) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white) ![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
 
 ### Selected projects
 
